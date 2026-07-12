@@ -1,17 +1,17 @@
 event_id,date,event_name,category,description
-1,2008-07-11,Brent Price All-Time Peak,Market Extreme,Brent hit an all-time record near $147/barrel on strong China/India demand and a weak dollar, just before the financial crisis.
-2,2008-09-15,Lehman Brothers Collapse,Economic Shock,Lehman's collapse triggered the global financial crisis; oil demand evaporated and Brent crashed roughly 70%.
-3,2010-12-18,Arab Spring Onset,Geopolitical Conflict,Uprisings across MENA began in Tunisia and spread regionally, raising fears of supply disruption.
-4,2011-02-17,Libyan Civil War,Geopolitical Conflict,Libyan civil war cut ~1.5M bpd of output, adding a risk premium to prices already elevated post-crisis.
-5,2012-01-23,EU Oil Embargo on Iran,Sanctions,EU banned imports of Iranian crude over its nuclear program, tightening supply of Iranian barrels.
-6,2014-06-01,Start of 2014 Oil Price Collapse,Market Shift,US shale surge created a growing supply glut; Brent began a sustained slide from over $110.
-7,2014-11-27,OPEC Declines to Cut Production,OPEC Policy,OPEC chose to defend market share instead of cutting output, accelerating the collapse toward $50.
-8,2016-01-16,Iran Sanctions Lifted (JCPOA),Sanctions,Sanctions on Iran lifted post-nuclear deal, adding Iranian supply as prices hit a cycle low near $27.
-9,2016-11-30,First OPEC+ Production Cut Deal,OPEC Policy,OPEC and non-OPEC producers agreed to their first coordinated cut since 2008, supporting recovery.
-10,2018-05-08,US Withdraws from Iran Nuclear Deal,Sanctions,US exit from JCPOA and reimposition of Iran sanctions raised supply concerns.
-11,2019-09-14,Attack on Saudi Aramco Facilities,Geopolitical Conflict,Strikes on Abqaiq/Khurais knocked out ~half of Saudi output, causing a sharp one-day spike.
-12,2020-03-08,Saudi-Russia Price War,OPEC Policy,OPEC+ talks collapsed; Saudi Arabia ramped output just as COVID-19 destroyed demand.
-13,2020-04-12,Record OPEC+ Production Cut Deal,OPEC Policy,OPEC+ agreed to a historic ~9.7M bpd cut to stabilize the market.
-14,2020-04-20,Negative WTI Oil Price Event,Market Extreme,US crude futures briefly settled below zero on storage constraints and collapsed demand.
-15,2022-02-24,Russian Invasion of Ukraine,Geopolitical Conflict,Russia's invasion triggered supply fears from the world's 2nd-largest exporter, sending Brent toward $128.
-16,2022-03-08,US Bans Russian Oil Imports,Sanctions,US/UK banned Russian oil imports, formalizing Western moves to restrict Russian energy revenue.
+1,2008-07-11,Brent Price All-Time Peak,Market Extreme,"Brent hit an all-time record near $147/barrel on strong China/India demand and a weak dollar, just before the financial crisis."
+2,2008-09-15,Lehman Brothers Collapse,Economic Shock,"Lehman's collapse triggered the global financial crisis; oil demand evaporated and Brent crashed roughly 70%."
+3,2010-12-18,Arab Spring Onset,Geopolitical Conflict,"Uprisings across MENA began in Tunisia and spread regionally, raising fears of supply disruption."
+4,2011-02-17,Libyan Civil War,Geopolitical Conflict,"Libyan civil war cut ~1.5M bpd of output, adding a risk premium to prices already elevated post-crisis."
+5,2012-01-23,EU Oil Embargo on Iran,Sanctions,"EU banned imports of Iranian crude over its nuclear program, tightening supply of Iranian barrels."
+6,2014-06-01,Start of 2014 Oil Price Collapse,Market Shift,"US shale surge created a growing supply glut; Brent began a sustained slide from over $110."
+7,2014-11-27,OPEC Declines to Cut Production,OPEC Policy,"OPEC chose to defend market share instead of cutting output, accelerating the collapse toward $50."
+8,2016-01-16,Iran Sanctions Lifted (JCPOA),Sanctions,"Sanctions on Iran lifted post-nuclear deal, adding Iranian supply as prices hit a cycle low near $27."
+9,2016-11-30,First OPEC+ Production Cut Deal,OPEC Policy,"OPEC and non-OPEC producers agreed to their first coordinated cut since 2008, supporting recovery."
+10,2018-05-08,US Withdraws from Iran Nuclear Deal,Sanctions,"US exit from JCPOA and reimposition of Iran sanctions raised supply concerns."
+11,2019-09-14,Attack on Saudi Aramco Facilities,Geopolitical Conflict,"Strikes on Abqaiq/Khurais knocked out ~half of Saudi output, causing a sharp one-day spike."
+12,2020-03-08,Saudi-Russia Price War,OPEC Policy,"OPEC+ talks collapsed; Saudi Arabia ramped output just as COVID-19 destroyed demand."
+13,2020-04-12,Record OPEC+ Production Cut Deal,OPEC Policy,"OPEC+ agreed to a historic ~9.7M bpd cut to stabilize the market."
+14,2020-04-20,Negative WTI Oil Price Event,Market Extreme,"US crude futures briefly settled below zero on storage constraints and collapsed demand."
+15,2022-02-24,Russian Invasion of Ukraine,Geopolitical Conflict,"Russia's invasion triggered supply fears from the world's 2nd-largest exporter, sending Brent toward $128."
+16,2022-03-08,US Bans Russian Oil Imports,Sanctions,"US/UK banned Russian oil imports, formalizing Western moves to restrict Russian energy revenue."
